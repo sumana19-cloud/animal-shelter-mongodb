@@ -1,0 +1,31 @@
+animal_type,breed,intakes,adoptions,avg_los_days,adoption_rate
+Cat,Domestic Shorthair,37994,16908,22.59,44.5
+Cat,Domestic Medium Hair,3912,1898,22.36,48.52
+Cat,Domestic Longhair,1814,896,21.54,49.39
+Cat,Siamese,1528,736,19.36,48.17
+Cat,American Shorthair,267,106,20.16,39.7
+Cat,Snowshoe,209,110,25.51,52.63
+Cat,Maine Coon,142,80,21.78,56.34
+Cat,Manx,129,70,21.64,54.26
+Cat,Russian Blue,96,50,21.63,52.08
+Cat,Ragdoll,59,31,20.58,52.54
+Cat,Himalayan,50,25,8.18,50.0
+Cat,Persian,35,23,18.07,65.71
+Cat,Bengal,19,10,9.25,52.63
+Cat,Balinese,18,13,37.15,72.22
+Cat,Abyssinian,17,9,30.2,52.94
+Dog,Pit Bull,10382,4006,30.69,38.59
+Dog,Labrador Retriever,9923,5115,19.06,51.55
+Dog,Chihuahua Shorthair,8204,3943,11.62,48.06
+Dog,German Shepherd,4658,2413,15.2,51.8
+Dog,Australian Cattle Dog,2248,1283,22.11,57.07
+Dog,Dachshund,1745,896,9.67,51.35
+Dog,Boxer,1494,711,22.93,47.59
+Dog,Border Collie,1417,772,13.85,54.48
+Dog,Siberian Husky,1287,602,10.11,46.78
+Dog,Miniature Poodle,1191,440,7.55,36.94
+Dog,Beagle,1034,469,11.76,45.36
+Dog,Great Pyrenees,989,429,11.17,43.38
+Dog,Catahoula,978,527,21.82,53.89
+Dog,Australian Shepherd,962,469,12.84,48.75
+Dog,Yorkshire Terrier,920,361,7.21,39.24

@@ -1,0 +1,65 @@
+intake_condition,outcome_type,count,condition_total,pct
+Normal,Adoption,50745,107102,47.38
+Normal,Transfer,30534,107102,28.51
+Normal,Return to Owner,20051,107102,18.72
+Normal,Euthanasia,4166,107102,3.89
+Normal,Died,629,107102,0.59
+Normal,Rto-Adopt,608,107102,0.57
+Normal,Disposal,300,107102,0.28
+Normal,Missing,58,107102,0.05
+Normal,Relocate,11,107102,0.01
+Injured,Euthanasia,1968,6511,30.23
+Injured,Adoption,1776,6511,27.28
+Injured,Transfer,1595,6511,24.5
+Injured,Return to Owner,796,6511,12.23
+Injured,Died,205,6511,3.15
+Injured,Disposal,112,6511,1.72
+Injured,Rto-Adopt,48,6511,0.74
+Injured,Relocate,8,6511,0.12
+Injured,Missing,3,6511,0.05
+Sick,Euthanasia,1942,4973,39.05
+Sick,Transfer,1585,4973,31.87
+Sick,Adoption,868,4973,17.45
+Sick,Return to Owner,232,4973,4.67
+Sick,Died,170,4973,3.42
+Sick,Disposal,139,4973,2.8
+Sick,Rto-Adopt,35,4973,0.7
+Sick,Missing,2,4973,0.04
+Nursing,Transfer,2097,3452,60.75
+Nursing,Adoption,1056,3452,30.59
+Nursing,Died,108,3452,3.13
+Nursing,Return to Owner,100,3452,2.9
+Nursing,Euthanasia,83,3452,2.4
+Nursing,Disposal,4,3452,0.12
+Nursing,Missing,4,3452,0.12
+Aged,Return to Owner,166,426,38.97
+Aged,Adoption,91,426,21.36
+Aged,Transfer,87,426,20.42
+Aged,Euthanasia,76,426,17.84
+Aged,Died,5,426,1.17
+Aged,Rto-Adopt,1,426,0.23
+Other,Transfer,81,219,36.99
+Other,Adoption,74,219,33.79
+Other,Return to Owner,39,219,17.81
+Other,Euthanasia,23,219,10.5
+Other,Disposal,1,219,0.46
+Other,Rto-Adopt,1,219,0.46
+Feral,Transfer,69,107,64.49
+Feral,Adoption,25,107,23.36
+Feral,Return to Owner,6,107,5.61
+Feral,Euthanasia,5,107,4.67
+Feral,Died,2,107,1.87
+Pregnant,Transfer,39,77,50.65
+Pregnant,Adoption,30,77,38.96
+Pregnant,Return to Owner,7,77,9.09
+Pregnant,Died,1,77,1.3
+Medical,Adoption,26,60,43.33
+Medical,Transfer,20,60,33.33
+Medical,Return to Owner,9,60,15.0
+Medical,Rto-Adopt,2,60,3.33
+Medical,Euthanasia,2,60,3.33
+Medical,Died,1,60,1.67
+Behavior,Adoption,9,16,56.25
+Behavior,Return to Owner,3,16,18.75
+Behavior,Euthanasia,2,16,12.5
+Behavior,Rto-Adopt,2,16,12.5

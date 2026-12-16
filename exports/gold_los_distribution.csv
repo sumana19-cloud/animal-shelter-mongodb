@@ -1,0 +1,29 @@
+stays,animal_type,los_bucket
+172,Bird,1: < 1 day
+193,Bird,2: 1–7 days
+194,Bird,3: 1–4 weeks
+14,Bird,4: 1–3 months
+2,Bird,5: 3–12 months
+10086,Cat,1: < 1 day
+13524,Cat,2: 1–7 days
+11002,Cat,3: 1–4 weeks
+9270,Cat,4: 1–3 months
+2003,Cat,5: 3–12 months
+81,Cat,6: 1 year +
+10568,Dog,1: < 1 day
+31271,Dog,2: 1–7 days
+18921,Dog,3: 1–4 weeks
+6466,Dog,4: 1–3 months
+2381,Dog,5: 3–12 months
+228,Dog,6: 1 year +
+3,Livestock,1: < 1 day
+3,Livestock,2: 1–7 days
+5,Livestock,3: 1–4 weeks
+3,Livestock,4: 1–3 months
+5,Livestock,5: 3–12 months
+4653,Other,1: < 1 day
+1241,Other,2: 1–7 days
+423,Other,3: 1–4 weeks
+177,Other,4: 1–3 months
+52,Other,5: 3–12 months
+2,Other,6: 1 year +
